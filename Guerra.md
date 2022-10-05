@@ -1,0 +1,1 @@
+Meu jogo e sobre uma guerra mundial que era composto por 5 pais e 4 deles se ajudaram para ataca apenas um aonde os países era Alemanha Estados Unidos Russia Polônia e Ulcrânia aonde os 4 atacava a Russia para conquista o teritorio da Russia
